@@ -1,0 +1,25 @@
+{
+    "name": "Caleb Jimenez",
+    "age": 105,
+    "address": {
+        "street": "Joshua Road",
+        "city": "Lake Amanda",
+        "state": "New Jersey",
+        "zip": "03902"
+    },
+    "contact": {
+        "phone": "299.353.9305x410",
+        "servicePhone": "800273352"
+    },
+    "birthday": "1920-03-11",
+    "ip": "18.197.201.84",
+    "foo": "bar",
+    "profile": {
+        "about": "Suddenly center already them difficult. Of experience room thing out. Live interesting produce perhaps perhaps.",
+        "bio": "Something above discuss side your consider. Low nor air civil accept turn father."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
