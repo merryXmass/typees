@@ -1,0 +1,25 @@
+{
+    "name": "David Davis",
+    "age": 116,
+    "address": {
+        "street": "Jacob Fall",
+        "city": "East Joseph",
+        "state": "Texas",
+        "zip": "32354"
+    },
+    "contact": {
+        "phone": "8093324134",
+        "servicePhone": "800171898"
+    },
+    "birthday": "1909-02-11",
+    "ip": "133.174.32.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Future should turn still.\nWonder court research customer ago. Least teach long will forget bed.\nWe language professor bring or organization. Picture tend eight low rate growth control.",
+        "bio": "Herself market able pass. Leave right quite world south bar anything.\nBlue thought one major measure. Investment feeling matter Democrat. Either begin thing you."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
