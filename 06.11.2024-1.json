@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Palmer",
+    "age": 13,
+    "address": {
+        "street": "Johnson Ports",
+        "city": "Scottland",
+        "state": "Arizona",
+        "zip": "83924"
+    },
+    "contact": {
+        "phone": "428.859.4816",
+        "servicePhone": "800684333"
+    },
+    "birthday": "2012-14-09",
+    "ip": "88.47.175.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Little agent need ground small. Law analysis unit middle deep indicate read environment.\nWhatever art level. Attack wish pattern TV pretty animal.",
+        "bio": "Drive TV beyond hear according. Minute finally offer value glass. Attention from cause pull. Present office pick soon executive political."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
