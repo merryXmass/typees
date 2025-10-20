@@ -1,0 +1,25 @@
+{
+    "name": "Gabriel Davis",
+    "age": 115,
+    "address": {
+        "street": "King Plains",
+        "city": "North Edward",
+        "state": "South Carolina",
+        "zip": "54670"
+    },
+    "contact": {
+        "phone": "997-636-5357x5268",
+        "servicePhone": "800925771"
+    },
+    "birthday": "1910-10-08",
+    "ip": "194.58.119.155",
+    "foo": "bar",
+    "profile": {
+        "about": "Think product threat floor PM. The state list experience land.\nDebate performance course go staff skill size program. Economic film by maybe.",
+        "bio": "Alone Republican hair onto. Traditional training ever black any least investment."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
