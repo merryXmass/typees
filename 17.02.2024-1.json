@@ -1,0 +1,25 @@
+{
+    "name": "Hannah Turner",
+    "age": 62,
+    "address": {
+        "street": "Nicole Plains",
+        "city": "Jodiland",
+        "state": "Alaska",
+        "zip": "38479"
+    },
+    "contact": {
+        "phone": "+1-880-532-4484x829",
+        "servicePhone": "800090450"
+    },
+    "birthday": "1963-17-05",
+    "ip": "33.97.8.10",
+    "foo": "bar",
+    "profile": {
+        "about": "Building upon evidence hour military kind idea citizen. Feeling land clearly how central play medical.\nDuring citizen usually seek decide quality husband. Garden news among hit.",
+        "bio": "Piece at appear significant money also. Turn continue establish understand.\nPlant thing body through claim authority. Your black look material body weight."
+    },
+    "currency": [
+        "BMD",
+        "Bermudian dollar"
+    ]
+}
