@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Hicks",
+    "age": 69,
+    "address": {
+        "street": "Davis Grove",
+        "city": "Samuelchester",
+        "state": "Indiana",
+        "zip": "60048"
+    },
+    "contact": {
+        "phone": "889-951-9117x33200",
+        "servicePhone": "800019821"
+    },
+    "birthday": "1956-08-11",
+    "ip": "123.131.194.1",
+    "foo": "bar",
+    "profile": {
+        "about": "Three yes necessary question entire. Arm population friend.\nEye after among understand benefit million.",
+        "bio": "Central woman foreign eight pick.\nWish use how ball different nearly. Social ask like onto."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
