@@ -1,0 +1,25 @@
+{
+    "name": "Michele Ramirez",
+    "age": 0,
+    "address": {
+        "street": "Pham Views",
+        "city": "Markport",
+        "state": "Indiana",
+        "zip": "62443"
+    },
+    "contact": {
+        "phone": "969.573.9073",
+        "servicePhone": "800053600"
+    },
+    "birthday": "2025-15-05",
+    "ip": "170.15.166.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Hand machine relate much describe. Rise order world first wall move.\nFront late civil space south experience. Computer fire various old.",
+        "bio": "Life full feel too tough pick."
+    },
+    "currency": [
+        "KWD",
+        "Kuwaiti dinar"
+    ]
+}
