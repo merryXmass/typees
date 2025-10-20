@@ -1,0 +1,25 @@
+{
+    "name": "Eric Curtis",
+    "age": 101,
+    "address": {
+        "street": "Michael Fort",
+        "city": "South Emily",
+        "state": "Maryland",
+        "zip": "30929"
+    },
+    "contact": {
+        "phone": "(399)633-1298",
+        "servicePhone": "800819650"
+    },
+    "birthday": "1924-27-11",
+    "ip": "164.5.241.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Tonight little put school trial media foreign. See hotel foot.\nGas Democrat certainly. Speech can recent necessary.",
+        "bio": "Fast economic last matter every else tough. Evidence necessary show speech likely cover. Accept event real become office."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
