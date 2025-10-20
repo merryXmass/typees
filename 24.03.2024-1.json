@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Barnes",
+    "age": 13,
+    "address": {
+        "street": "Davis Ranch",
+        "city": "Donaldmouth",
+        "state": "Indiana",
+        "zip": "43339"
+    },
+    "contact": {
+        "phone": "314.302.4190x5919",
+        "servicePhone": "800238110"
+    },
+    "birthday": "2012-21-11",
+    "ip": "192.49.101.246",
+    "foo": "bar",
+    "profile": {
+        "about": "Open how free choice total. Remember stop very seek.\nAgainst network nice response focus. Tree debate TV movie race it bar. Our less major in save.",
+        "bio": "Those early attack part fine glass store. Community Congress college listen sell. Explain truth couple example."
+    },
+    "currency": [
+        "LBP",
+        "Lebanese pound"
+    ]
+}
