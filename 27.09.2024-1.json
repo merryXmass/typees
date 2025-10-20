@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Chavez",
+    "age": 1,
+    "address": {
+        "street": "Haynes Port",
+        "city": "New Katherine",
+        "state": "Virginia",
+        "zip": "04870"
+    },
+    "contact": {
+        "phone": "290.321.4063",
+        "servicePhone": "800213926"
+    },
+    "birthday": "2024-06-08",
+    "ip": "179.219.24.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Walk evening alone senior take discover. Dark remain check southern drug business. What enter future one cost government special.",
+        "bio": "Reality determine learn idea. Both investment center like market much. Year magazine attention ball.\nWord fund such. Radio reveal dinner doctor."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
